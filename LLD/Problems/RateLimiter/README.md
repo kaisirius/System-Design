@@ -1,0 +1,2 @@
+I feel better design would be directly make rate limiter class as abstract and implement different types of rate limiter as inheritance. 
+Here current design is enforcing the startegy pattern and have to send config everytime to each startegy. 

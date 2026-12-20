@@ -21,7 +21,7 @@ public class AirlineManagementSystem {
     private Map<String, Passenger> passengers;
 
     private BookingManager bookingManager;
-    private IPaymentStrategy paymentStrategy;
+    private PaymentStrategy paymentStrategy;
     private SearchService searchService;
 
     private static AirlineManagementSystem instance;
@@ -153,7 +153,7 @@ public class AirlineManagementSystem {
         paymentStrategy.processPayment(amount);
     }
 
-    public void setPaymentStrategy(IPaymentStrategy paymentStrategy) {
+    public void setPaymentStrategy(PaymentStrategy paymentStrategy) {
         this.paymentStrategy = paymentStrategy;
     }
 
@@ -173,7 +173,7 @@ public class AirlineManagementSystem {
         return bookingManager;
     }
 
-    public IPaymentStrategy getPaymentStrategy() {
+    public PaymentStrategy getPaymentStrategy() {
         return paymentStrategy;
     }
 
